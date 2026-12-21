@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prince Sharma | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating Glass Navbar -->
+  <header class="navbar">
+    <a href="#home" class="logo">PS<span>.</span></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="badge">Student • Newton School of Technology</p>
+        <h1>Hi, I'm <span class="metallic">Prince Sharma</span></h1>
+        <p class="subtitle">
+          Computer Science student passionate about Python programming, clean web interfaces,
+          and exploring how Large Language Models work under the hood.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn secondary">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <h2 class="section-title">About Me</h2>
+      <div class="card about-card">
+        <p>
+          I am currently pursuing my undergraduate studies at <strong>Newton School of Technology</strong>.
+          I enjoy building practical developer tools, experimenting with AI/LLM workflows, and crafting
+          minimal, high-contrast web layouts using semantic HTML and modern CSS.
+        </p>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+      <h2 class="section-title">Education</h2>
+      <div class="card education-card">
+        <div class="edu-header">
+          <div>
+            <h3>Newton School of Technology</h3>
+            <p class="edu-degree">B.Tech in Computer Science &amp; AI</p>
+          </div>
+          <span class="edu-roll">Roll No: 2402608066</span>
+        </div>
+        <div class="edu-coursework">
+          <span class="coursework-label">Relevant Coursework:</span>
+          <div class="pill-group">
+            <span class="tech-pill">Python Programming</span>
+            <span class="tech-pill">Web Development (HTML5 &amp; CSS3)</span>
+            <span class="tech-pill">Problem Solving &amp; Logic</span>
+            <span class="tech-pill">Linux Command Line</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section (No JavaScript) -->
+    <section id="skills" class="section">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="card skill-card">
+          <h3>Python</h3>
+          <p>Functions, loops, recursion, problem-solving, and algorithmic logic.</p>
+        </div>
+        <div class="card skill-card">
+          <h3>HTML5</h3>
+          <p>Semantic structure, accessible layouts, and clean document architecture.</p>
+        </div>
+        <div class="card skill-card">
+          <h3>CSS3</h3>
+          <p>Flexbox, CSS Grid, responsive design, animations, and glassmorphism.</p>
+        </div>
+        <div class="card skill-card">
+          <h3>Tools &amp; Workflow</h3>
+          <p>VS Code, Git &amp; GitHub, macOS Terminal, and Linux CLI basics.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (Bento Grid) -->
+    <section id="projects" class="section">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="bento-grid">
+        <!-- Project 1 -->
+        <article class="card project-card featured">
+          <div class="project-header">
+            <span class="project-tag">AI / LLM Tool</span>
+            <h3>llm-playground</h3>
+          </div>
+          <p>
+            An interactive environment for testing prompts, comparing model outputs, and
+            experimenting with Large Language Model parameters in a structured workspace.
+          </p>
+          <div class="project-footer">
+            <div class="pill-group">
+              <span class="tech-pill">Python</span>
+              <span class="tech-pill">HTML</span>
+              <span class="tech-pill">CSS</span>
+            </div>
+            <a
+              href="https://github.com/yourusername/llm-playground"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="repo-btn"
+            >
+              View on GitHub &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card project-card">
+          <div class="project-header">
+            <span class="project-tag">AI Architecture</span>
+            <h3>llm-pipeline-explorer</h3>
+          </div>
+          <p>
+            A visual explorer designed to break down and inspect each stage of an LLM
+            processing pipeline—from tokenization and context handling to final generation.
+          </p>
+          <div class="project-footer">
+            <div class="pill-group">
+              <span class="tech-pill">Python</span>
+              <span class="tech-pill">HTML</span>
+              <span class="tech-pill">CSS</span>
+            </div>
+            <a
+              href="https://github.com/yourusername/llm-pipeline-explorer"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="repo-btn"
+            >
+              View on GitHub &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="card project-card">
+          <div class="project-header">
+            <span class="project-tag">Utility Web App</span>
+            <h3>number-system-converter</h3>
+          </div>
+          <p>
+            A responsive converter supporting seamless translation between Decimal, Binary,
+            Octal, and Hexadecimal number systems with clean input validation.
+          </p>
+          <div class="project-footer">
+            <div class="pill-group">
+              <span class="tech-pill">HTML</span>
+              <span class="tech-pill">CSS</span>
+            </div>
+            <a
+              href="https://github.com/yourusername/number-system-converter"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="repo-btn"
+            >
+              View on GitHub &rarr;
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <h2 class="section-title">Contact</h2>
+      <div class="card contact-card">
+        <p>Interested in collaborating or reviewing my coursework and projects? Reach out below.</p>
+        <div class="contact-links">
+          <a href="mailto:your.email@example.com" class="btn primary">Email Me</a>
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="btn secondary">GitHub</a>
+          <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" class="btn secondary">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Prince Sharma. Built with pure HTML &amp; CSS.</p>
+  </footer>
+</body>
+</html>
